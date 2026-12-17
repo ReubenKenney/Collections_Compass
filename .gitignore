@@ -1,0 +1,62 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Confidential information
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# macOS system files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Machine learning tracking
+mlruns/
+mlartifacts/
+
+# Temporary files
+*.log
+*.tmp
+
+# Confidential datasets
+*.csv
+*.xlsx
+*.parquet
+*.db
+*.sqlite
+# Security certificates and keys
+*.pem
+*.key
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Additional temporary files
+*.swp
+
+# Additional database files
+*.sqlite3
+mlflow.db
